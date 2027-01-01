@@ -56,7 +56,7 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
-    "mqtt-packet": "^9.0.2",
+    "mqtt-packet": "^10.0.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.75.0",
     "vite": "^7.3.8",
