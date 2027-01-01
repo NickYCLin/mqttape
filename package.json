@@ -33,7 +33,7 @@
   },
   "dependencies": {
     "buffer": "^6.0.3",
-    "cbor-x": "^1.6.9",
+    "cbor-x": "^1.6.12",
     "electron-updater": "^6.8.11",
     "mqtt": "^5.18.0",
     "protobufjs": "^8.8.1",
